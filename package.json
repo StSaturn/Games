@@ -1,0 +1,22 @@
+{
+  "name": "unclaimed",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Unclaimed: a short horror game at a night-shift lost-and-found desk",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "package:itch": "npm run build && cd dist && rm -f ../unclaimed-web.zip && zip -qr ../unclaimed-web.zip .",
+    "test": "node tests/playthrough.mjs",
+    "build:single": "npm run build && node scripts/single-file.mjs"
+  },
+  "dependencies": {
+    "phaser": "3.88.2"
+  },
+  "devDependencies": {
+    "typescript": "5.6.3",
+    "vite": "5.4.11"
+  }
+}
